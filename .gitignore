@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Development / test artifacts
+.test-tmp/
+*.log
+
+# Package manager lockfiles (plugin packages install as git deps; the lockfile
+# is a per-profile artifact and does not belong in the published repo)
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

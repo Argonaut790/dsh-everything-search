@@ -1,0 +1,10 @@
+# dsh-everything-search bundle patch: inserts the host-only plugin row into
+# the web profile roster. The node half (exports ".") runs in the host process
+# and registers the everything_search / everything_status agent tools; there is
+# no browser half, so nothing is injected into the GUI client.
+#
+# Activate with:
+#   dsh plugin --profile web add github:Argonaut790/dsh-everything-search
+- insert:
+    - id: everything-search
+      name: '@linxin666/dsh-everything-search'
